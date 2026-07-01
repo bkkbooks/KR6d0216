@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6d0216/v1
+canonical_location: https://kanripo.org/bkk/KR6d0216/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 始終心要注
+  identifiers:
+    alt_id:
+    - X56n0938
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X56/X56n0938.xml
+    old_id: X56n0938
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0216_000.yaml, hash: 'sha256:2f58cc9ba9fca728b2cbb43c75681f1512d2c35a09a76677e186ccf73ed9bc1f'}
+  - {seq: 1, filename: KR6d0216_001.yaml, hash: 'sha256:08e1473956e231842088a88bcf0e21cf6cb6b272e5670fd8b82786a47e6c7d1e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0216_001.markers.yaml, hash: 'sha256:4a66d580c321f2fbfde27e32600b6f6f5632c5b967012e7a1cdb3953ac44a0b0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0216_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1339
+  label: 始終心要注
+  type: juan
+  level: 1
+hash: sha256:902910495adbe03f29645907b3b59e0ba934257a193f15c3875ffcc1bb405261
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0216/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 始終心要注
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X56/X56n0938.xml
+    old_id: X56n0938
+hash: sha256:2f58cc9ba9fca728b2cbb43c75681f1512d2c35a09a76677e186ccf73ed9bc1f
